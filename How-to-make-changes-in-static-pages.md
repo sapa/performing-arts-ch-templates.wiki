@@ -6,6 +6,8 @@
 
 E.g., "About" page can be found in https://github.com/sapa/performing-arts-ch-templates/blob/69e42aa480d9662c83d5856dc438b7f955ee5cc9/data/templates/http%253A%252F%252Fpage.performing-arts.ch%252FAbout.html
 
+## Where to commit changes to?
+
 - Best practice would be to have a local instance of the platform, make changes in the file locally and use git to push changes to the required branch.
 
 - After that the changes will be transferred to the server(s) with the script by an IT specialist. 
